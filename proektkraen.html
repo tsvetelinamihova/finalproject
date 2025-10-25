@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Coffee Shop</title>
+<meta charset="utf-8">
+<style>
+    * {
+     font-family:'Courier New', Courier, monospace;
+     background-color: beige;
+    }
+    #header-img {
+      width: 10%;  
+      display: block;
+      margin: auto; 
+    }
+    #titlecoffee {
+        color:maroon; 
+        font-size: 42px; 
+        text-align: center; 
+    }
+    nav {
+        font-size: 14px; 
+        text-align:center; 
+    }
+    a:link, a:visited {
+        text-decoration: none;
+        color:#4d300c; 
+    }
+    #menu, #order-form { 
+        color:rgb(125, 75, 0); 
+        font-size: 24px; 
+        text-align:center; 
+    }
+    .div1 {
+        display: flex; 
+        align-items: center;
+        gap: 2px; 
+    }
+    article>h3, form>h3 {
+        text-align: left;
+        size: 18px; 
+        color:rgb(164, 108, 40); 
+    }
+    .img {
+      height: 240px; 
+      width: 360px;  
+      border: solid; 
+    }
+    form {
+        text-align: left; 
+        font-size: 18px; 
+        color: black; 
+    }
+    h4 {
+        font-size: 20px; 
+        color:rgb(100, 50, 2); 
+    }
+    footer{
+        font-size: 20px; 
+        color:rgb(164, 108, 40); 
+    }
+</style>
+</head>
+<body>
+ <header>
+  <img id="header-img" src="https://cdn.pixabay.com/photo/2022/03/09/05/05/coffee-7057030_1280.png" alt="coffee">
+  <h1 id="titlecoffee">Coffee Shop</h1>
+  <nav>
+    <h2><a href="#menu">Menu</a></h2>
+    <h2><a href="#order-form">Order Form </a></h2>
+   </nav>
+ </header>
+<main>
+ <section id="menu">
+    <h2>Menu</h2>
+    <article>
+        <h3>Latte</h3>
+        <div class="div1">
+        <img class="img" src="https://cdn.pixabay.com/photo/2020/05/06/13/53/latte-art-5137677_1280.jpg" alt="latte">
+        <p>A latte features a smooth, creamy balance of rich espresso and steamed milk, offering a mild coffee flavor with subtle sweetness and a velvety texture. The price starts at <em>4,50 $</em>.</p>
+        </div>
+    </article>
+    <article>
+        <h3>Cappuccino</h3>
+        <div class="div1">
+        <img class="img" src=" https://cdn.pixabay.com/photo/2015/05/07/13/46/cappuccino-756490_1280.jpg" alt="cappuccino">
+        <p>A cappuccino delivers a bold espresso flavor balanced by equal parts steamed milk and airy foam, creating a rich, slightly nutty taste with a light, frothy texture. The price starts at <em>5 $</em>.</p>
+        </div>
+    </article>
+    <article>
+        <h3>Mocha</h3>
+        <div class="div1">
+        <img class="img" src="https://cdn.pixabay.com/photo/2019/06/12/20/19/coffee-4270159_1280.jpg" alt="mocha">
+        <p>A mocha combines the deep, robust flavor of espresso with the sweetness of chocolate and creamy steamed milk, resulting in a rich, indulgent, dessert-like drink. The price starts at <em>5,50 $</em>.</p>
+        </div>
+    </article>
+ </section>
+ <section id="order-form">
+  <h2>Place your order</h2>
+  <form>
+    <h3> Fill in the form to customize your drink</h3>
+    <h4>Select the base of your drink:</h4>
+    <label for="base"> Please choose 1 for latte, 2 for cappuccino, 3 for mocha. </label>
+    <br>
+    <br>
+    <input id="base" type="number" min="1" max="3" required>
+    <br> 
+    <h4>Select your preferred type of milk:</h4>
+    <input id="cow" type="radio" name="option">
+    <label for="cow">Cow milk</label>
+    <br>
+    <input id="plant" type="radio" name="option">
+    <label for="plant">Plant milk</label>
+    <br>
+    <input id="no" type="radio" name="option">
+    <label for="no">No milk</label>
+    <br>
+    <input id="nopref" type="radio" name="option">
+    <label for="nopref">No preference</label>
+    <br>
+    <h4>Select the syrups you want, if any:</h4>
+    <input type="checkbox" id="chocolate">
+    <label for="chocolate">Chocolate</label>
+    <br>
+    <input type="checkbox" id="caramel">
+    <label for="caramel">Caramel</label>
+    <br>
+    <input type="checkbox" id="vanilla">
+    <label for="vanilla">Vanilla</label>
+    <br>
+    <br>
+    <label for="additional" style="color:rgb(100, 50, 2); font-size: 20px; font-weight: bold; ">Please describe any further requirements:</label>
+    <br>
+    <textarea id="additional" rows="20" cols="20" placeholder="Provide details for your drink"></textarea>
+    <br>
+    <label for="submit" style="color:rgb(100, 50, 2); font-size: 20px; font-weight: bold; ">Go to checkout: </label>
+    <br>
+    <input type="submit" id="submit">
+  </form>
+ </section>
+</main>
+</body>
+<footer>
+    <p>Made with love by <em>Tsvetelina</em></p>
+</footer>
+</html> 
